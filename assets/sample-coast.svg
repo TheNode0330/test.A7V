@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d1b2a"/>
+      <stop offset="0.45" stop-color="#2d3f52"/>
+      <stop offset="0.72" stop-color="#a9603f"/>
+      <stop offset="1" stop-color="#e8a163"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffe3b0" stop-opacity="0.95"/>
+      <stop offset="0.45" stop-color="#f6b877" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#f6b877" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6a4a3c"/>
+      <stop offset="0.25" stop-color="#3a2e2c"/>
+      <stop offset="1" stop-color="#0a0d12"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#sky)"/>
+  <ellipse cx="400" cy="700" rx="330" ry="200" fill="url(#sun)"/>
+  <circle cx="400" cy="700" r="34" fill="#ffd9a0" opacity="0.85"/>
+  <path d="M0 760 L150 690 L260 730 L370 660 L470 720 L580 655 L700 715 L800 680 L800 1000 L0 1000 Z" fill="#1a1e24" opacity="0.9"/>
+  <rect y="740" width="800" height="260" fill="url(#sea)"/>
+  <g stroke="#f2b98a" opacity="0.35" stroke-width="2">
+    <path d="M60 800 L220 800"/>
+    <path d="M300 828 L470 828"/>
+    <path d="M520 790 L700 790"/>
+    <path d="M140 872 L330 872"/>
+    <path d="M420 900 L640 900"/>
+    <path d="M80 936 L260 936"/>
+  </g>
+  <path d="M560 742 L600 742 L596 752 L564 752 Z" fill="#05070a"/>
+  <path d="M580 700 L580 742" stroke="#05070a" stroke-width="2"/>
+  <path d="M580 702 L604 736 L580 740 Z" fill="#05070a"/>
+</svg>
